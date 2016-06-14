@@ -1,4 +1,4 @@
 # Welcome to the php wiki!
 hello world!
 ## good for you!
-### you are my god that you given me your stars!
+###  if you give me stars， you will be my god!

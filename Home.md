@@ -1,4 +1,2 @@
 # Welcome to the php wiki!
-hello world!
-## good for you!
-###  if you give me stars， you will be my god!
+###  if you give me stars , I will thank you very much!
